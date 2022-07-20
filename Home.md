@@ -13,7 +13,7 @@ Because of the different technologies used on the native SDKs and Web SDK, the W
 
 ![WebGL Intersect](https://user-images.githubusercontent.com/1261195/180045839-26dfcc0d-f8de-45ed-b578-addae4bd972e.png)
 
-Appendix A lists supported and unsupported features.
+[Appendix A](https://github.com/AgoraIO-Community/Agora_Unity_WebGL/wiki/Supported-Features-and-APIs#appendix-a---supported-apis) lists supported and unsupported features.
 
 ### Compatibility
 Unity does not officially support WebGL on mobile browsers. The WebGL SDK is designed for desktop browsers and works the best on Google Chrome.  Agora APIs that specifically call out for mobile support are not implemented.
