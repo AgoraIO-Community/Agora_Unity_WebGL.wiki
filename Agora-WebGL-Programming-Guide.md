@@ -1,5 +1,3 @@
-# Agora WebGL Programming Guide
-
 The WebGL plugin has almost the same applicable APIs as the original native SDK. This page explains the subtle differences between the native and WebGL target.
 
 ## SDK Import
