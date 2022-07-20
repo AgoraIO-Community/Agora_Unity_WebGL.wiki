@@ -1,3 +1,35 @@
+# Supported Features
+* Video Chat
+* Voice Chat
+* ScreenSharing
+* MultiChannel
+* AudioVolumeIndication
+* PushVideoFrame
+* DeviceManager
+* Transcoding
+* DataStream
+* AudioMixing
+* AudioRecording
+* MediaRelay
+* Effects
+* Watermark
+For more information, please see Appendix A - Supported APIs
+
+## Upcoming features:
+-   Spatial Audio
+-   VirtualBackground
+
+## Unsupported features:
+
+-   AudioRawDataManager
+-   VideoRawDataManager
+-   MetaDataObserver
+-   PacketObserver
+-   PushAudioFrame
+
+# ## 
+
+
 <h1 class="c2" id="h.p2zvmji09y31" style="padding-top: 20pt; color: rgb(0, 0, 0); font-size: 20pt; padding-bottom: 6pt; font-family: Arial; line-height: 1.15; break-after: avoid; orphans: 2; widows: 2; text-align: left; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; text-indent: 0px; text-transform: none; white-space: normal; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span class="c24" style="color: rgb(0, 0, 0); font-weight: 400; text-decoration: none; vertical-align: baseline; font-size: 20pt; font-family: Arial; font-style: normal;">Appendix A - Supported APIs</span></h1><p class="c4" style="margin: 0px; color: rgb(0, 0, 0); font-size: 11pt; font-family: Arial; padding-top: 0pt; padding-bottom: 0pt; line-height: 1.15; orphans: 2; widows: 2; text-align: left; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-indent: 0px; text-transform: none; white-space: normal; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span class="c6" style="color: rgb(0, 0, 0); font-weight: 400; text-decoration: none; vertical-align: baseline; font-size: 11pt; font-family: Arial; font-style: normal;">If an API is not listed here, then it is probably not supported.</span></p><p class="c4 c8" style="margin: 0px; color: rgb(0, 0, 0); font-size: 11pt; font-family: Arial; padding-top: 0pt; padding-bottom: 0pt; line-height: 1.15; orphans: 2; widows: 2; text-align: left; height: 11pt; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-indent: 0px; text-transform: none; white-space: normal; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span class="c6" style="color: rgb(0, 0, 0); font-weight: 400; text-decoration: none; vertical-align: baseline; font-size: 11pt; font-family: Arial; font-style: normal;"></span></p><a id="t.4814d726bda6cc558a90c3a8be378416b4097be3" style="color: rgb(0, 0, 0); font-family: Roboto, arial, sans, sans-serif; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"></a><a id="t.0" style="color: rgb(0, 0, 0); font-family: Roboto, arial, sans, sans-serif; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"></a>
 
 Class | C# Method
