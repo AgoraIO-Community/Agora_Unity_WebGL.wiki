@@ -4,14 +4,14 @@
 * ScreenSharing
 * MultiChannel
 * AudioVolumeIndication
-* PushVideoFrame
 * DeviceManager
-* Transcoding
-* DataStream
 * AudioMixing
+* PushVideoFrame
+* Sound Effects
+* DataStream
+* Transcoding
 * AudioRecording
 * MediaRelay
-* Effects
 * Watermark
 
 
