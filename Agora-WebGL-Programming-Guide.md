@@ -40,9 +40,9 @@ This API is not a 100% match to the native SDK. The main difference is that the 
 -   [Native SDK reference](https://docs.agora.io/en/Interactive%20Broadcast/API%20Reference/unity/classagora__gaming__rtc_1_1_i_rtc_engine.html?platform=Unity#a7dc9aa63ad1ba10f2451efd02e0f1f73)
 -   [Web SDK reference](https://docs.agora.io/en/Interactive%20Broadcast/API%20Reference/web_ng/interfaces/icameravideotrack.html?platform=Web#setencoderconfiguration)
 
-## String user id (a.k.a userAccount name) vs integer user id (i.e. uid)
+## String user id  vs integer user id 
 
-In the original Unity SDK and the Web SDK, both string user id and unsigned integer user id are accepted. However, Unity always gets an uint uid for remote users from the OnUserJoin() call. The Web gets a string id if the remote user joins with a string id. Therefore, the guideline is that not to use string user id if the applications are talking across the native (Unity) SDK and the Web SDK. Here is the summary on correspondence:
+In the original Unity SDK and the Web SDK, both string user id (a.k.a userAccount name) and unsigned integer user id (i.e. uid) are accepted. However, Unity always gets an uint uid for remote users from the OnUserJoin() call. The Web gets a string id if the remote user joins with a string id. Therefore, the guideline is that not to use string user id if the applications are talking across the native (Unity) SDK and the Web SDK. Here is the summary on correspondence:
 
 -   If native SDK uses string UID, web SDK uses int UID, there is no issue with audio or video call between native user and web user. Web will return int UID for the remote user.
 -   If native SDK uses int UID, web SDK uses string UID, native can receive audio and video stream from web side, but web cannot receive audio or video streams from native side, there is no call back for user joined or subscribe event on web side.
