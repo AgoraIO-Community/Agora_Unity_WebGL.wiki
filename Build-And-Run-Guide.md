@@ -32,7 +32,7 @@ Your WebGL project should be running on the default Web browser. We highly encou
 
 
 ![problem1](https://user-images.githubusercontent.com/1261195/180060675-18cd95b4-4cac-4d9a-bebc-58957a576579.png)
-You can run and local server at the build directory manually (MacOS):
+You can run a local server at the build directory manually.  For example,
 
 php -S localhost:3000
 
