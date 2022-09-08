@@ -6,6 +6,10 @@ This plugin, a.k.a. "WebGL SDK", is a wrapper library that uses Agora Web SDK 4.
 
 The WebGL plugin is separated from the main Unity SDK.  It can be used as a stand-alone SDK if the application is built for WebGL platform only.  Or the SDK can be applied to the main SDK as a complete SDK package.  In the current release, we provide both standalone version and complete version of the SDK to download.
 
+### Important Note
+**Please try to understand that application running in Editor is not the same as running in the Web browser.  The support for the Editor is by the native engine in Unity.  Therefore, you are running with the native part of the Agora SDK if you are testing on the Editor.  It shouldn't be a surprise that some behaviors will be different when you run the project on Web.**
+
+
 ***
 
 ## What are the limitations?
