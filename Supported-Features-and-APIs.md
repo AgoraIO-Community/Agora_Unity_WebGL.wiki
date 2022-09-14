@@ -13,13 +13,15 @@
 * AudioRecording
 * MediaRelay
 * Watermark
+* Virtual Background
 
 
 For more information, please see Appendix A - Supported APIs
+## Work in Progress
+- Spatial Audio
 
 ## Upcoming features:
--   Spatial Audio
--   VirtualBackground
+- RTM SDK (Separate Repo)
 
 ## Unsupported features:
 
