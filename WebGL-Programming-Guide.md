@@ -18,9 +18,9 @@ Clearly, ScreenSharing is on the top of the popular features list. The WebGL plu
 -   **[Desktop ScreenSharing](https://webgl.agoraguru.net/deskShare/index.html)**: shares a window captured by the desktop OS. This can be a whole display or a particular window on MacOS or Windows. Extended to the web browsers, this would also include tabs inside the browser. The core API is new, use  StartScreenCaptureForWeb() for this call.
 
 ### ScreenSharing on Web
-Starting in Refactor3 release, two new Web only APIs are added:
+Starting from the Refactor3 release, two new Web-only APIs are added:
  - **StartScreenCaptureForWeb**(**audioEnabled**): shares the screen, the current local user's webcam stream will be replaced by the screenshare stream.  Use the *audioEnabled* parameter to include audio from the screen.  This applies to a tab from the browser only.
- -   **StartNewScreenCaptureForWeb****(uid, audioEnabled)** can start a separate client that doesn’t take over the webcam stream. With an assigned *uid*, the remote client can identify this stream is a screensharing stream.
+ -   **StartNewScreenCaptureForWeb(uid, audioEnabled)** can start a separate client that doesn’t take over the webcam stream. With an assigned *uid*, the remote client can identify this stream is a screensharing stream.
  -   The similar APIs are also available to MultiChannel (i.e. AgoraChannel class)
 
 ![screensharing_chrome](https://user-images.githubusercontent.com/1261195/180055066-5322bc89-81d1-457d-a9d1-8569daab4f00.png)
