@@ -1,15 +1,7 @@
 The WebGL plugin has almost the same applicable APIs as the original native SDK. This page explains the subtle differences between the native and WebGL target.
 
 ## SDK Import
-### Method 1:
 Download the complete package and that will include the main Unity SDK and the WebGL plugin.
-
-### Method 2:
-The WebGL plugin works by itself when  the deployment target is WebGL only. However, in order to test your code in the Unity Editor and deploy to native platforms you should
-
-1.  Download and import the [official Unity SDK](https://assetstore.unity.com/packages/tools/video/agora-video-sdk-for-unity-134502).
-2.  Download and import the standalone Agora WebGL plugin package, overwrite any files that exist in the official Unity SDK.
-3.  You may need to restart Unity Editor after the import
 
 ## Scene Update
 
