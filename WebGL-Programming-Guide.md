@@ -29,8 +29,8 @@ Starting from the Refactor3 release, two new Web-only APIs are added:
 
 This API is not a 100% match to the native SDK. The main difference is that the mirror mode parameter does not exist for the Web. If your original code sets the mirror-mode true and expects the video stream to become left-right flipped for the remote viewer, this won’t be the case for the Web user. Please leverage other ways to achieve the same effect. The following documents explain the difference:
 
--   [Native SDK reference](https://docs.agora.io/en/Interactive%20Broadcast/API%20Reference/unity/classagora__gaming__rtc_1_1_i_rtc_engine.html?platform=Unity#a7dc9aa63ad1ba10f2451efd02e0f1f73)
--   [Web SDK reference](https://docs.agora.io/en/Interactive%20Broadcast/API%20Reference/web_ng/interfaces/icameravideotrack.html?platform=Web#setencoderconfiguration)
+-   [Native SDK reference](https://api-ref.agora.io/en/video-sdk/unity/3.x/classagora__gaming__rtc_1_1_i_rtc_engine.html#a7dc9aa63ad1ba10f2451efd02e0f1f73)
+-   [Web SDK reference](https://api-ref.agora.io/en/voice-sdk/web/4.x/interfaces/videoencoderconfiguration.html)
 
 ## String user id  vs integer user id 
 
