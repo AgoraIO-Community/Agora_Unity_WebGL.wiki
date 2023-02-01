@@ -46,7 +46,7 @@ In the original Unity SDK and the Web SDK, both string user id (a.k.a userAccoun
 -   The native version doesn’t combine more than one user in one callback; the WebGL version implements the design with multiple users in the list when possible.
 
 ## OnVideoSizeChanged (How to detect remote video resolution)
-In the Web SDK, there is no equivalent passive callback API that would activate _OnVideoSizeChanged_ as in Unity.  The way you can get the resolution is by calling _getRemoteVideoStats_ from the Web client.  Therefore, the wrapper API is added in the WebGL SDK for this purpose.  Try calling **OnVideoSizeChanged** from your application code logic to activate the OnVideoSizeChanged callback.
+In the Web SDK, there is no equivalent passive callback API that would activate _OnVideoSizeChanged_ as in Unity.  The way you can get the resolution is by calling _getRemoteVideoStats_ from the Web client.  Therefore, the wrapper API is added in the WebGL SDK for this purpose.  Try calling **GetRemoteVideoStats** from your application code logic to activate the OnVideoSizeChanged callback.
 
 ## DataStream Signaling
 
