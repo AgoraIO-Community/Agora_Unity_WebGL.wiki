@@ -9,19 +9,20 @@ The application needs an **AgoraEventHandler** instance to communicate with the 
 
 ![eventHandler](https://user-images.githubusercontent.com/1261195/180053137-3eeb4b5c-e50c-4432-ab75-a7a578214946.png)
 
-
 ## ScreenSharing
 
 Clearly, ScreenSharing is on the top of the popular features list. The WebGL plugin covers this for:
 
--   **[App ScreenSharing (Push Video Stream)](https://webgl.agoraguru.net/appshare/index.html)**: shares a particular texture within the Unity Application. This texture could be the entire visible screen through the main camera or a static texture. See the included *app-screenshare-sample* demo for this feature. The core API in use is PushVideoFrame(). The order of *SetExternalVideoSource*() and *JoinChannel*() calls are different from the native behavior.
--   **[Desktop ScreenSharing](https://webgl.agoraguru.net/deskShare/index.html)**: shares a window captured by the desktop OS. This can be a whole display or a particular window on MacOS or Windows. Extended to the web browsers, this would also include tabs inside the browser. The core API is new, use  StartScreenCaptureForWeb() for this call.
+-   **App ScreenSharing (Push Video Stream)**: shares a particular texture within the Unity Application. This texture could be the entire visible screen through the main camera or a static texture. See the included *app-screenshare-sample* demo for this feature. The core API in use is PushVideoFrame(). The order of *SetExternalVideoSource*() and *JoinChannel*() calls are different from the native behavior.
+-   **Desktop ScreenSharing**: shares a window captured by the desktop OS. This can be a whole display or a particular window on MacOS or Windows. Extended to the web browsers, this would also include tabs inside the browser. The core API is new, use  StartScreenCaptureForWeb() and StartNewScreenCaptureForWeb for this call.
 
 ### ScreenSharing on Web
 Starting from the Refactor3 release, two new Web-only APIs are added:
  - **StartScreenCaptureForWeb**(**audioEnabled**): shares the screen, the current local user's webcam stream will be replaced by the screenshare stream.  Use the *audioEnabled* parameter to include audio from the screen.  This applies to a tab from the browser only.
- -   **StartNewScreenCaptureForWeb(uid, audioEnabled)** can start a separate client that doesn’t take over the webcam stream. With an assigned *uid*, the remote client can identify this stream is a screensharing stream.
+ -   **StartNewScreenCaptureForWeb(uid, audioEnabled, screenshareToken)** can start a separate client that doesn’t take over the webcam stream. With an assigned *uid*, the remote client can identify this stream is a screensharing stream.  Note that the screenshare token is a separate token from the token that is used for the main camera.  And it is associated with the *uid* you pass in this call.
  -   The similar APIs are also available to MultiChannel (i.e. AgoraChannel class)
+
+
 
 ![screensharing_chrome](https://user-images.githubusercontent.com/1261195/180055066-5322bc89-81d1-457d-a9d1-8569daab4f00.png)
 ### ScreenSharing FAQ
