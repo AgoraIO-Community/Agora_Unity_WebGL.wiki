@@ -53,6 +53,12 @@ In the original Unity SDK and the Web SDK, both string user id (a.k.a userAccoun
 
 -   On native, this includes local user’s callback; the WebGL version supports remote users only.
 -   The native version doesn’t combine more than one user in one callback; the WebGL version implements the design with multiple users in the list when possible.
+-   To adjust the response latency of the callback, use the SetParameter API call
+```csharp
+_agoraEngine.SetParameter("AUDIO_VOLUME_INDICATION_INTERVAL", time);
+```
+The time ranges from 200ms to 4000ms.
+
 
 ## OnVideoSizeChanged (How to detect remote video resolution)
 In the Web SDK, there is no equivalent passive callback API that would activate _OnVideoSizeChanged_ as in Unity.  The way you can get the resolution is by calling _getRemoteVideoStats_ from the Web client.  Therefore, the wrapper API is added in the WebGL SDK for this purpose.  Try calling **GetRemoteVideoStats** from your application code logic to activate the OnVideoSizeChanged callback.
