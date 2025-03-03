@@ -25,4 +25,4 @@ The WebGL SDK is designed for desktop browsers and works the best on Google Chro
 ***
 
 ## Where can I see a demo?
-The SDK includes a demo that replaces the original Unity Video SDK demo.  Furthermore, the API-Examples folder and FunctionalTests folder contains more examples to supplement the demo.  You may find a selection of the demos online at [https://webgl.agoraguru.net](https://webgl.agoraguru.net).  Since the demos were built with a fixed test-mode AppID, you should choose a different channel name for your test, if you don’t want to run into other unknown developers who are testing the demo at the same time.
+The SDK includes a demo that replaces the original Unity Video SDK demo.  Furthermore, the API-Examples folder and FunctionalTests folder contains more examples to supplement the demo.  You may find a selection of the demos online at [this location](https://webgl.agora.bigtimer.us).  Since the demos were built with a fixed test-mode AppID, you should choose a different channel name for your test, if you don’t want to run into other unknown developers who are testing the demo at the same time.
